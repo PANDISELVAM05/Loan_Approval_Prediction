@@ -1,0 +1,15 @@
+Loan Approval Prediction Result
+===============================
+Gender: 1
+Married: 0
+Dependents: 1
+Education: 1
+Self Employed: 1
+Applicant Income: 4000
+Coapplicant Income: 1500
+Loan Amount: 500
+Loan Amount Term: 360
+Credit History: 1
+Property Area: 2
+
+Loan Approval Prediction: YES
